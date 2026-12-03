@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>eZ Platform Search</name>
-        <version>1.0</version>
+        <version>1.2.4</version>
+        <status>community</status>
         <copyright>Copyright (C) 2015 Netgen d.o.o. All rights reserved.</copyright>
         <license>GPL v2.0</license>
         <info_url>http://www.netgenlabs.com</info_url>

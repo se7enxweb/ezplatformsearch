@@ -1,7 +1,7 @@
 {
     "name": "netgen/ezplatformsearch",
-    "description": "eZ Platform Search is an eZ Publish legacy extension that integrates eZ Platform search capabilities into eZ Publish legacy",
-    "type": "ezpublish-legacy-extension",
+    "description": "eZ Platform Search is an eZ Publish legacy extension that integrates eZ Platform search capabilities into eZ Publish legacy Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "license": "GPL-2.0-only",
     "authors": [
         {
@@ -13,6 +13,7 @@
         "ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "ezplatformsearch"
     }
 }
