@@ -1,6 +1,12 @@
 eZ Platform Search extension changelog
 ======================================
 
+1.2.5 (19.12.2026)
+------------------
+
+* Published as `se7enxweb/ezplatformsearch`, which replaces `netgen/ezplatformsearch` at the same version
+* Requires `se7enxweb/exponential-legacy-installer`, the 7x installer for the `exponential-extension` type, in place of `ezsystems/ezpublish-legacy-installer`
+
 1.2.2 (05.03.2018)
 ------------------
 

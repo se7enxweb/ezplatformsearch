@@ -11,10 +11,10 @@ class ezplatformsearchInfo
     public static function info()
     {
         return array( 'Name' => "ezplatformsearch",
-                      'Version' => "1.2.4",
+                      'Version' => "1.2.5",
                       'Official status' => "Community Project",
                       'Copyright' => "Copyright (C) netgen; Copyright (C) 2026 7x",
-                      'License' => "see the LICENSE file",
+                      'License' => "GNU General Public License v2.0",
                       'Info_url' => "https://github.com/se7enxweb/ezplatformsearch"
                       );
     }
