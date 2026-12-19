@@ -1,9 +1,9 @@
 eZ Platform Search extension
 ============================
 
-[![Downloads](https://img.shields.io/packagist/dt/netgen/ezplatformsearch.svg?style=flat-square)](https://packagist.org/packages/netgen/ezplatformsearch/stats)
-[![Latest stable](https://img.shields.io/packagist/v/netgen/ezplatformsearch.svg?style=flat-square)](https://packagist.org/packages/netgen/ezplatformsearch)
-[![License](https://img.shields.io/github/license/netgen/ezplatformsearch.svg?style=flat-square)](LICENSE)
+[![Downloads](https://img.shields.io/packagist/dt/se7enxweb/ezplatformsearch.svg?style=flat-square)](https://packagist.org/packages/se7enxweb/ezplatformsearch/stats)
+[![Latest stable](https://img.shields.io/packagist/v/se7enxweb/ezplatformsearch.svg?style=flat-square)](https://packagist.org/packages/se7enxweb/ezplatformsearch)
+[![License](https://img.shields.io/github/license/se7enxweb/ezplatformsearch.svg?style=flat-square)](LICENSE)
 [![PHP](https://img.shields.io/badge/php-%3E%3D%205.6-8892BF.svg?style=flat-square)](https://secure.php.net/)
 
 eZ Platform Search is an eZ Publish legacy extension that integrates eZ Platform search
@@ -32,8 +32,11 @@ Installation instructions
 Use Composer to install the extension:
 
 ```
-composer require netgen/ezplatformsearch:^1.0
+composer require se7enxweb/ezplatformsearch:^1.2.5
 ```
+
+The package replaces `netgen/ezplatformsearch`, so a project that required the old name
+can switch to `se7enxweb/ezplatformsearch` without other changes.
 
 ### Activate extension
 
