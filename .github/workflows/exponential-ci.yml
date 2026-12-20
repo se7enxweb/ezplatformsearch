@@ -1,0 +1,59 @@
+name: Exponential CI
+on: [push, pull_request]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.4', '8.5', '8.6']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          tools: composer
+      - run: php -v | head -1
+      - name: PHP lint
+        run: find . -name '*.php' -not -name '*.ini.append.php' -not -name '*.ini.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l > /dev/null
+      - name: composer validate
+        run: composer validate --no-check-publish --no-check-lock
+
+  synergy:
+    name: Resolves with 7x Synergy 8.2 (PHP ${{ matrix.php }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.4', '8.5', '8.6']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: package
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          tools: composer
+      - name: Resolve the package next to 7x Synergy 8.2
+        run: |
+          mkdir project && cd project
+          cat > composer.json <<'JSON'
+          {
+              "name": "se7enxweb/ezplatformsearch-ci",
+              "type": "project",
+              "minimum-stability": "stable",
+              "repositories": [
+                  { "type": "path", "url": "../package", "options": { "versions": { "se7enxweb/ezplatformsearch": "2.0.0" } } }
+              ],
+              "require": {
+                  "se7enxweb/ezplatformsearch": "2.0.0",
+                  "se7enxweb/synergy": "~8.2.5"
+              },
+              "config": {
+                  "allow-plugins": { "se7enxweb/exponential-legacy-installer": true }
+              }
+          }
+          JSON
+          composer update --dry-run --no-interaction --no-progress
