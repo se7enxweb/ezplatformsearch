@@ -1,6 +1,20 @@
 eZ Platform Search extension changelog
 ======================================
 
+2.0.0 (19.12.2026)
+------------------
+
+* The 2.x line for Ibexa 4 and later, including the Exponential Platform 6.x stack (Ibexa 6 through the se7enxweb 6.x packages, 7x Synergy 8.2): the search plugin uses the Ibexa namespaces and the `ibexa.spi.search`, persistence handler and `ibexa.api.repository` services
+* Published as `se7enxweb/ezplatformsearch`, which replaces `netgen/ezplatformsearch` at the same version
+* Requires `se7enxweb/exponential-legacy-installer` in place of `ezsystems/ezpublish-legacy-installer`
+* CI on PHP 8.4, 8.5 and 8.6, and a check that the package resolves together with 7x Synergy 8.2
+
+1.2.5 (19.12.2026)
+------------------
+
+* Published as `se7enxweb/ezplatformsearch`, which replaces `netgen/ezplatformsearch` at the same version
+* Requires `se7enxweb/exponential-legacy-installer`, the 7x installer for the `exponential-extension` type, in place of `ezsystems/ezpublish-legacy-installer`
+
 1.2.2 (05.03.2018)
 ------------------
 

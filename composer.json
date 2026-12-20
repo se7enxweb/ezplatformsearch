@@ -1,7 +1,7 @@
 {
-    "name": "netgen/ezplatformsearch",
-    "description": "eZ Platform Search is an eZ Publish legacy extension that integrates Ibexa OSS search capabilities into eZ Publish legacy",
-    "type": "ezpublish-legacy-extension",
+    "name": "se7enxweb/ezplatformsearch",
+    "description": "Platform search for the Exponential legacy kernel: integrates the Ibexa OSS and Exponential Platform search engines into Exponential 6. Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "license": "GPL-2.0-only",
     "authors": [
         {
@@ -10,9 +10,15 @@
         }
     ],
     "require": {
-        "ezsystems/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2"
+    },
+    "replace": {
+        "netgen/ezplatformsearch": "self.version"
     },
     "extra": {
+        "exponential": {
+            "status": "community"
+        },
         "ezpublish-legacy-extension-name": "ezplatformsearch"
     }
 }
